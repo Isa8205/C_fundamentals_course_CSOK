@@ -1,0 +1,7 @@
+1: Try to add generic functionality to the `vect.c` inside `lib` dir.
+        Hints
+    - Use `void *` type for the return type as well as value.
+    - Since `void *` doesn't have a defined size, pass an `elem_size` arguement.
+    - When using the functions, ensure to cast them to concrete types
+
+    -> This comes in handy when transitioning to generics in Rust.
